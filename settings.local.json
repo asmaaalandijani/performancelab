@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:design.dga.gov.sa)",
+      "PowerShell(npm *)",
+      "PowerShell(Copy-Item *)"
+    ]
+  }
+}
